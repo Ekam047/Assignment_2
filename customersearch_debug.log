@@ -1,0 +1,2 @@
+Query: SELECT customerID,firstname,lastname FROM customer WHERE lastname LIKE 'muhammad%' ORDER BY lastname
+Search Result: [{"customerID":"21","firstname":"Muhammad","lastname":"muhammad"},{"customerID":"22","firstname":"Muhammad","lastname":"muhammad"},{"customerID":"23","firstname":"Muhammad","lastname":"muhammad"}]
